@@ -1,0 +1,27 @@
+html>
+<head>
+</head>
+<body>
+<form onsubmit="return validateform()">
+ <input type="text"id="name" placeholder="enter name "><br> <br> 
+ <input type="text"id="email" placeholder="enter email"> <br> <br>
+ <input type="password"id="password" placeholder="enter password"> <br> <br>
+ <button type="submit">Submit</button>
+ </form>
+ <script>
+ function validateform()
+ {
+    let name= document.getElementById("name").value;
+    let email= document.getElementById("email").value;
+    let password= document.getElementById("password").value;
+    if( name===""||email===""||password==="")
+    {
+      alert("all field requred")
+      return false;
+      
+    }
+      return true;
+ }
+ </script>
+ </body>
+ </html>
